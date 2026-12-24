@@ -7,7 +7,7 @@ Say "deploy this project" and Claude puts it online on [Gozle](https://gozle.org
 ## Install
 
 ```
-/plugin install gozle
+/plugin install gozle --marketplace gozle/claude-plugin
 ```
 
 The first time Claude uses Gozle, a browser window opens. Sign in with your email or Google, choose what Claude may do and how much it may spend per month, and click Allow. You need a Gozle account. New projects and servers are paid from your Gozle balance; prices are at https://gozle.org.
