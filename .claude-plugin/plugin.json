@@ -8,7 +8,7 @@
   "repository": "https://github.com/gozle/claude-plugin",
   "license": "MIT",
   "keywords": ["hosting", "deploy", "vps", "postgresql", "docker"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://gozle.org/docs/projects",
   "supportUrl": "https://gozle.org/docs",
   "privacyPolicyUrl": "https://gozle.org/legal/privacy",

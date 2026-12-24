@@ -1,6 +1,6 @@
 # Gozle for Claude
 
-![Gozle](./icon.png)
+![Gozle](./.claude-plugin/icon.png)
 
 Say "deploy this project" and Claude puts it online on [Gozle](https://gozle.org): it uploads the code, builds it, turns on HTTPS and gives you the address. Claude can also read logs, fix a crashed project, connect a domain or PostgreSQL, and rent a server.
 
