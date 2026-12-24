@@ -1,0 +1,8 @@
+{
+  "name": "gozle-plugins",
+  "owner": { "name": "Gozle", "email": "support@gozle.org" },
+  "description": "Gozle hosting for your AI",
+  "plugins": [
+    { "name": "gozle", "source": "./", "description": "Deploy sites, bots and apps to Gozle hosting from your project folder." }
+  ]
+}

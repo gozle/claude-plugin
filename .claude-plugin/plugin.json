@@ -1,0 +1,15 @@
+{
+  "name": "gozle",
+  "displayName": "Gozle",
+  "version": "1.0.0",
+  "description": "Deploy sites, bots and apps to Gozle hosting from your project folder, read logs, fix crashes, connect domains and databases, and rent servers.",
+  "author": { "name": "Gozle", "email": "support@gozle.org", "url": "https://gozle.org" },
+  "homepage": "https://gozle.org/ai",
+  "license": "MIT",
+  "keywords": ["hosting", "deploy", "vps", "postgresql", "docker"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://gozle.org/docs/projects",
+  "supportUrl": "https://gozle.org/docs",
+  "privacyPolicyUrl": "https://gozle.org/legal/privacy",
+  "termsOfServiceUrl": "https://gozle.org/legal/terms"
+}

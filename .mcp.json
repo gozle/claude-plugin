@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "gozle": { "type": "http", "url": "https://api.gozle.org/mcp" }
+  }
+}
